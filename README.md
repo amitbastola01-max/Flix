@@ -32,7 +32,7 @@
 2. Download the latest `.apk`.
 3. Allow **Install unknown apps** and install.
 
-## 🛠️ Build
+##  Build
 
 1. Download `Flix.zip` from the `source` release.
 2. Extract it and open the project in Android Studio.

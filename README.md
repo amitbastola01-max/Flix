@@ -14,19 +14,19 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 | | Feature |
 |---|---|
-| 🔥 | Trending titles, Top 10 lists and search |
-| 📚 | Watchlist and viewing history |
-| 🔄 | Optional Trakt and SIMKL sync |
-| 👤 | Multiple profiles |
-| ▶️ | Built-in player with subtitle support |
-| 📥 | Offline downloads |
-| 🎨 | Floating glass navigation bar |
+| | Trending titles, Top 10 lists and search |
+| | Watchlist and viewing history |
+| | Optional Trakt and SIMKL sync |
+| | Multiple profiles |
+| | Built-in player with subtitle support |
+| | Offline downloads |
+| | Floating glass navigation bar |
 
-## 📲 Install
+##  Install
 
 1. Open [Releases](https://github.com/amitbastola01-max/Flix/releases).
 2. Download the latest `.apk`.
@@ -38,7 +38,7 @@
 2. Extract it and open the project in Android Studio.
 3. Build the APK.
 
-## 🙏 Credits
+##  Credits
 
 Based on [Euthopiar](https://github.com/TheARCreactorGUY/Euthopiar).
 

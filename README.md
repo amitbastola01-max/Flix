@@ -18,13 +18,13 @@
 
 | | Feature |
 |---|---|
-| | Trending titles, Top 10 lists and search |
-| | Watchlist and viewing history |
-| | Optional Trakt and SIMKL sync |
-| | Multiple profiles |
-| | Built-in player with subtitle support |
-| | Offline downloads |
-| | Floating glass navigation bar |
+|.| Trending titles, Top 10 lists and search |
+|.| Watchlist and viewing history |
+|.| Optional Trakt and SIMKL sync |
+|.| Multiple profiles |
+|.| Built-in player with subtitle support |
+|.| Offline downloads |
+|.| Floating glass navigation bar |
 
 ##  Install
 
